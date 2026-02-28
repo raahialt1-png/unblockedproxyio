@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unblocked Proxy</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom scrollbar for a cleaner look */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #0f172a; }
+        ::-webkit-scrollbar-thumb { background: #334155; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #475569; }
+    </style>
+</head>
+<body class="bg-slate-950 text-white font-sans overflow-hidden w-full h-screen m-0">
+
+    <!-- HOME VIEW -->
+    <div id="home-view" class="min-h-screen flex flex-col items-center justify-center p-4 relative w-full h-full">
+        <!-- Background Decorative Elements -->
+        <div class="absolute top-[-10%] left-[-10%] w-96 h-96 bg-indigo-600 rounded-full mix-blend-multiply filter blur-[128px] opacity-40"></div>
+        <div class="absolute bottom-[-10%] right-[-10%] w-96 h-96 bg-purple-600 rounded-full mix-blend-multiply filter blur-[128px] opacity-40"></div>
+
+        <div class="relative z-10 w-full max-w-3xl flex flex-col items-center">
+            <!-- Logo/Header -->
+            <div class="mb-12 text-center select-none">
+                <h1 class="text-5xl md:text-7xl font-extrabold tracking-tight mb-4">
+                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 to-purple-500">Unblocked</span>
+                    <span class="text-white">Proxy</span>
+                </h1>
+                <p class="text-slate-400 text-lg md:text-xl font-medium">
+                    Browse freely. Search instantly. No restrictions.
+                </p>
+            </div>
+
+            <!-- Search Bar -->
+            <form id="home-search-form" class="w-full mb-16 relative group">
+                <div class="absolute inset-0 bg-gradient-to-r from-indigo-500 to-purple-500 rounded-full blur opacity-25 group-hover:opacity-50 transition duration-500"></div>
+                <div class="relative flex items-center bg-slate-900 border border-slate-800 rounded-full px-6 py-4 shadow-2xl">
+                    <!-- Search Icon -->
+                    <svg class="text-slate-400 mr-4" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                    
+                    <input
+                        id="home-input"
+                        type="text"
+                        class="w-full bg-transparent text-white text-lg outline-none placeholder-slate-500"
+                        placeholder="Search the web or type a URL..."
+                        autocomplete="off"
+                    />
+                    <button 
+                        type="submit"
+                        class="ml-4 bg-indigo-600 hover:bg-indigo-500 text-white px-6 py-2 rounded-full font-semibold transition-colors shadow-lg shadow-indigo-500/30"
+                    >
+                        Go
+                    </button>
+                </div>
+            </form>
+
+            <!-- Features Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 w-full max-w-4xl px-4">
+                <div class="flex flex-col items-center text-center p-6 rounded-2xl bg-slate-900/50 border border-slate-800 backdrop-blur-sm">
+                    <div class="w-12 h-12 rounded-full bg-indigo-500/20 flex items-center justify-center mb-4 text-indigo-400">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+                    </div>
+                    <h3 class="text-white font-semibold text-lg mb-2">Lightning Fast</h3>
+                    <p class="text-slate-400 text-sm">Optimized loading speeds for a seamless browsing experience.</p>
+                </div>
+
+                <div class="flex flex-col items-center text-center p-6 rounded-2xl bg-slate-900/50 border border-slate-800 backdrop-blur-sm">
+                    <div class="w-12 h-12 rounded-full bg-purple-500/20 flex items-center justify-center mb-4 text-purple-400">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                    </div>
+                    <h3 class="text-white font-semibold text-lg mb-2">Secure Sandbox</h3>
+                    <p class="text-slate-400 text-sm">Your sessions are isolated in a secure iframe environment.</p>
+                </div>
+
+                <div class="flex flex-col items-center text-center p-6 rounded-2xl bg-slate-900/50 border border-slate-800 backdrop-blur-sm">
+                    <div class="w-12 h-12 rounded-full bg-emerald-500/20 flex items-center justify-center mb-4 text-emerald-400">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+                    </div>
+                    <h3 class="text-white font-semibold text-lg mb-2">Auto-Search</h3>
+                    <p class="text-slate-400 text-sm">Smart URL detection routes non-links directly to Google.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- BROWSER VIEW -->
+    <div id="browser-view" class="hidden flex-col h-screen w-full bg-slate-900">
+        <!-- Browser Top Bar -->
+        <div class="flex items-center px-4 py-2 bg-slate-800 border-b border-slate-700 shadow-md z-10 w-full">
+            <div class="flex space-x-2 mr-4 text-slate-400">
+                <button id="btn-home" class="p-2 rounded-lg hover:bg-slate-700 hover:text-white transition-colors" title="Home">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+                </button>
+                <button id="btn-refresh" class="p-2 rounded-lg hover:bg-slate-700 hover:text-white transition-colors" title="Refresh">
+                    <svg id="refresh-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 4 23 10 17 10"></polyline><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"></path></svg>
+                </button>
+            </div>
+            
+            <form id="browser-search-form" class="flex-grow flex items-center max-w-4xl bg-slate-900 rounded-full px-4 py-1.5 border border-slate-700 focus-within:border-indigo-500 transition-colors">
+                <svg class="text-emerald-500 mr-2" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+                <input
+                    id="browser-input"
+                    type="text"
+                    class="w-full bg-transparent text-slate-200 outline-none placeholder-slate-500"
+                    placeholder="Search Google or enter a URL"
+                    autocomplete="off"
+                />
+            </form>
+        </div>
+
+        <!-- Iframe Container -->
+        <div class="flex-grow relative bg-white w-full h-full">
+            <!-- Loading Spinner -->
+            <div id="loading-spinner" class="absolute inset-0 flex items-center justify-center bg-slate-100 z-0 hidden">
+                <div class="animate-spin rounded-full h-12 w-12 border-b-2 border-indigo-600"></div>
+            </div>
+            
+            <iframe
+                id="proxy-iframe"
+                class="w-full h-full border-none relative z-10"
+                title="UnblockedProxy Browser"
+                sandbox="allow-same-origin allow-scripts allow-forms"
+            ></iframe>
+        </div>
+    </div>
+
+    <script>
+        // DOM Elements
+        const homeView = document.getElementById('home-view');
+        const browserView = document.getElementById('browser-view');
+        const homeSearchForm = document.getElementById('home-search-form');
+        const browserSearchForm = document.getElementById('browser-search-form');
+        const homeInput = document.getElementById('home-input');
+        const browserInput = document.getElementById('browser-input');
+        const proxyIframe = document.getElementById('proxy-iframe');
+        const btnHome = document.getElementById('btn-home');
+        const btnRefresh = document.getElementById('btn-refresh');
+        const refreshIcon = document.getElementById('refresh-icon');
+        const loadingSpinner = document.getElementById('loading-spinner');
+
+        // ==========================================
+        // 🚀 PROXY SERVER CONFIGURATION
+        // ==========================================
+        // Once you deploy your own proxy server (on Render, Koyeb, etc.),
+        // put the URL here. 
+        // Example: const PROXY_PREFIX = 'https://your-app.onrender.com/proxy/';
+        const PROXY_PREFIX = ''; 
+
+        // Logic to format URLs and Searches
+        function processInput(query) {
+            let finalUrl = query.trim();
+            if (!finalUrl) return '';
+
+            // Check if it already has a protocol
+            if (!finalUrl.startsWith('http://') && !finalUrl.startsWith('https://')) {
+                // Check if it looks like a domain (e.g., discord.com, nebulaproxy.io)
+                const domainRegex = /^[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
+                if (domainRegex.test(finalUrl) && !finalUrl.includes(' ')) {
+                    finalUrl = `https://${finalUrl}`;
+                } else {
+                    // Otherwise, treat as a search query
+                    finalUrl = `https://www.google.com/search?q=${encodeURIComponent(finalUrl)}&igu=1`;
+                }
+            }
+
+            // If a custom proxy server is set up, route the traffic through it!
+            if (PROXY_PREFIX !== '') {
+                // We encode the URL so it can be safely passed to your backend
+                return PROXY_PREFIX + encodeURIComponent(finalUrl);
+            }
+
+            // Otherwise, just return the raw URL (which will get blocked by X-Frame-Options on many sites)
+            return finalUrl;
+        }
+
+        // Show Loading State
+        function setLoading(isLoading) {
+            if (isLoading) {
+                loadingSpinner.classList.remove('hidden');
+                refreshIcon.classList.add('animate-spin');
+            } else {
+                loadingSpinner.classList.add('hidden');
+                refreshIcon.classList.remove('animate-spin');
+            }
+        }
+
+        // Handle the actual search/navigation
+        function executeSearch(query) {
+            if (!query.trim()) return;
+            
+            const targetUrl = processInput(query);
+            
+            // Sync inputs
+            homeInput.value = query;
+            browserInput.value = query;
+
+            // Switch views
+            homeView.classList.add('hidden');
+            browserView.classList.remove('hidden');
+            browserView.classList.add('flex'); // Add flex back because hidden removes it
+
+            // Set iframe and loading
+            setLoading(true);
+            proxyIframe.src = targetUrl;
+        }
+
+        // Event Listeners
+        homeSearchForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            executeSearch(homeInput.value);
+        });
+
+        browserSearchForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            executeSearch(browserInput.value);
+        });
+
+        btnHome.addEventListener('click', () => {
+            // Hide browser, show home
+            browserView.classList.add('hidden');
+            browserView.classList.remove('flex');
+            homeView.classList.remove('hidden');
+            
+            // Clear data
+            proxyIframe.src = '';
+            homeInput.value = '';
+            browserInput.value = '';
+            setLoading(false);
+        });
+
+        btnRefresh.addEventListener('click', () => {
+            if (!proxyIframe.src) return;
+            setLoading(true);
+            const currentSrc = proxyIframe.src;
+            proxyIframe.src = '';
+            setTimeout(() => { proxyIframe.src = currentSrc; }, 50);
+        });
+
+        proxyIframe.addEventListener('load', () => {
+            // Remove loading spinner when iframe finishes loading
+            setLoading(false);
+        });
+    </script>
+</body>
+</html>
